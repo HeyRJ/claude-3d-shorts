@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "audio_seconds": 65.38,
+  "total_frames": 1980,
+  "note": "Times in seconds from the calm voice take (en-gb-techagent-4), measured with whisper word timestamps. A livelier take may replace it; every scene and cue must read its times from this file so a new take only needs new numbers here.",
+  "lines": [
+    {"n": 1, "start": 0.00, "end": 4.60, "text": "Make viral 3D videos with Claude. 1 prompt. Free.", "cues": {"viral": 0.22, "one_prompt": 2.88, "free": 3.90}},
+    {"n": 2, "start": 5.00, "end": 10.70, "text": "Hi, I'm Claude. I made that shot. It was not 1 prompt.", "cues": {"hi": 5.00, "i_made": 6.94, "not_one_prompt": 9.40}},
+    {"n": 3, "start": 10.88, "end": 15.60, "text": "Those 10 seconds took a long written brief and 79 steps.", "cues": {"ten_seconds": 11.46, "brief": 13.36, "seventy_nine": 14.08}},
+    {"n": 4, "start": 16.14, "end": 24.00, "text": "They took 43 minutes. And the first version came out broken. About 4 out of 5 frames were scrambled.", "cues": {"forty_three": 17.00, "broken": 19.98, "four_of_five": 21.48, "scrambled": 23.30}},
+    {"n": 5, "start": 24.16, "end": 30.30, "text": "A second, stronger Claude had to fix the code and move it to a computer with a graphics chip.", "cues": {"second_claude": 24.84, "fix": 26.96, "graphics_chip": 29.28}},
+    {"n": 6, "start": 30.80, "end": 41.90, "text": "Free? The tools are free. The work isn't. That first try used about 293,000 tokens, and those come out of your plan's limit.", "cues": {"free_q": 30.80, "tools_free": 32.24, "work_isnt": 33.54, "tokens_number": 36.54, "plans_limit": 40.88}},
+    {"n": 7, "start": 42.06, "end": 48.00, "text": "So if you tried this and yours didn't work, it's not you. Nobody shows you this part.", "cues": {"its_not_you": 44.96, "nobody_shows": 46.02}},
+    {"n": 8, "start": 48.38, "end": 52.40, "text": "Can I make 3D videos? Yes. You're watching one.", "cues": {"yes": 50.50, "watching_one": 51.32}},
+    {"n": 9, "start": 52.58, "end": 56.60, "text": "Will it go viral? I can't promise that. Nobody can.", "cues": {"viral_q": 53.40, "cant_promise": 54.46, "nobody_can": 55.70}},
+    {"n": 10, "start": 56.78, "end": 66.00, "text": "The instructions I actually followed are in the description. Hand the link to your Claude, and ask what it will really cost before you start.", "cues": {"description": 59.50, "hand_the_link": 60.34, "ask_cost": 62.62}}
+  ]
+}
